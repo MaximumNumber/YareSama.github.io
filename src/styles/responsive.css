@@ -1,0 +1,91 @@
+/* ── Mobile fixes ─────────────────────────────────────── */
+html, body { overflow-x: clip; }
+
+@media (max-width: 768px) {
+  /* never leave content hidden while waiting for a scroll animation */
+  .reveal-section { opacity: 1; transform: none; }
+  .clip-reveal { clip-path: none; }
+
+  /* Elaina greets visitors first */
+  .side-by-side { display: flex; flex-direction: column; }
+  .side-by-side .elaina-avatar-frame { order: -1; align-self: center; margin: 96px auto 12px; }
+  .side-by-side .elaina-avatar-frame img { width: auto; max-width: 80vw; object-fit: contain; }
+  .side-by-side #home { margin-top: 0; }
+
+  /* comfortable menu tap targets; no empty thumbnail column */
+  #nav .links .nav-link { display: block; width: fit-content; margin: 0 auto; padding: 12px 4px; }
+  /* a closed menu must not leave the current-page underline on screen */
+  #nav .links:not(.active) { visibility: hidden; }
+  .blog-list-thumb-placeholder { display: none; }
+}
+
+/* ── Elaina artwork ───────────────────────────────────── */
+.nav-avatar { border-radius: 50%; object-fit: cover; }
+/* ── Phone layout ─────────────────────────────────────── */
+@media (max-width: 768px) {
+  .meteor { display: none !important; }
+  .side-by-side #home { margin-inline: 0; padding-inline: 22px; align-items: center; text-align: center; }
+  .side-by-side #home .availability-badge { align-self: center; }
+  .side-by-side .elaina-avatar-frame img { height: 34vh; }
+  #home #greeting-text { min-height: 3em; }
+  #home .info { text-align: center; }
+  #home .hero-cta-row { display: flex; flex-direction: column; align-self: stretch; gap: 12px; }
+  #home .hero-cta-row a { display: block; margin: 0; text-align: center; }
+  #contact { text-align: center; }
+  #contact a.cv { margin-inline: auto; }
+}
+
+.nav-link.nav-active { position: relative; }
+.nav-link.nav-active::after { content: "✦"; position: absolute; left: -0.95em; top: 50%; margin: 0; font-size: 0.6em; line-height: 1; translate: 0 -50%; }
+@media (min-width: 769px) {
+.nav-link.nav-active { margin-left: 1em !important; }
+}
+
+.blog-content h1,
+.blog-content h2,
+.blog-content h3,
+.blog-content h4 {
+  color: #c4a8e8;
+  font-family: Inconsolata;
+  margin-top: 36px;
+  margin-bottom: 8px;
+}
+.blog-content h2 { font-size: 26px; }
+@media only screen and (max-width: 850px) {
+.blog-content h2 { font-size: 22px; }
+}
+.blog-toc-sidebar { width: 260px; margin-right: 48px; }
+.blog-toc-title { font-size: 13px; color: #d4b46a; }
+.blog-toc-item { font-size: 14.5px; color: #c9c5de; padding-block: 7px; }
+.blog-toc-item--sub { font-size: 13.5px; color: #a9a5c4; }
+.toc-mobile { display: none; border: 1px solid rgba(196, 168, 232, .35); border-radius: 10px; background: #100e24; margin: 0 0 24px; }
+.toc-mobile summary { cursor: pointer; padding: 14px 16px; font: 600 15px Cinzel, serif; color: #e8e4f6; }
+.toc-mobile nav { max-height: 50vh; overflow-y: auto; padding: 0 16px 10px; }
+.toc-mobile .blog-toc-item { border: 0; }
+.blog-content h2, .blog-content h3 { scroll-margin-top: 100px; }
+@media (max-width: 1180px) {
+.toc-mobile { display: block; }
+}
+
+/* Phones: wide tables scroll inside themselves and nothing widens the page. */
+@media only screen and (max-width: 640px) {
+  html, body {
+    overflow-x: clip;
+  }
+  .blog-content table {
+    display: block;
+    overflow-x: auto;
+  }
+}
+
+/* Phones: long inline code and links wrap; the menu and carousel arrows stay inside the screen. */
+@media only screen and (max-width: 640px) {
+  .blog-content p,
+  .blog-content li {
+    overflow-wrap: anywhere;
+  }
+  header,
+  .reveal-section {
+    overflow-x: clip;
+  }
+}

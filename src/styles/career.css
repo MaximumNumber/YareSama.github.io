@@ -1,0 +1,203 @@
+/* ══════════════════════════════════════════════════════════
+   CAREER PAGE — Timeline layout
+   ══════════════════════════════════════════════════════════ */
+
+.career-hero {
+  padding-bottom: 10px;
+}
+
+.career-page-body {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 0 5% 60px 5%;
+}
+
+.career-section {
+  margin-top: 52px;
+}
+
+/* ── Timeline container ──────────────────────────────────── */
+.career-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  padding-left: 32px;
+  border-left: 2px solid rgba(196, 168, 232, 0.18);
+  margin-top: 32px;
+}
+
+/* ── Single entry ────────────────────────────────────────── */
+.career-entry {
+  position: relative;
+  padding: 0 0 40px 36px;
+}
+
+.career-entry:last-child {
+  padding-bottom: 0;
+}
+
+/* Dot on the timeline line */
+.career-entry::before {
+  content: '';
+  position: absolute;
+  left: -7px;
+  top: 6px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #c4a8e8;
+  border: 2px solid #1a1530;
+  box-shadow: 0 0 0 3px rgba(196, 168, 232, 0.18);
+  flex-shrink: 0;
+}
+
+/* ── Period label ────────────────────────────────────────── */
+.career-entry__period {
+  font-family: Cinzel, serif;
+  font-size: 11px;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+  color: #d4b46a;
+  margin-bottom: 8px;
+}
+
+/* ── Content block ───────────────────────────────────────── */
+.career-entry__content {
+  background: #12102a;
+  border: 1px solid rgba(196, 168, 232, 0.1);
+  border-radius: 10px;
+  padding: 20px 24px;
+  transition: border-color 0.25s, box-shadow 0.25s;
+}
+
+.career-entry__content:hover {
+  border-color: rgba(196, 168, 232, 0.32);
+  box-shadow: 0 6px 28px rgba(139, 108, 196, 0.12);
+}
+
+/* ── Header row (title + location) ──────────────────────── */
+.career-entry__header {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  margin-bottom: 4px;
+}
+
+.career-entry__title {
+  font-family: Cinzel, serif;
+  font-size: 17px;
+  color: #e0dcf0;
+  margin: 0;
+  font-weight: 600;
+  line-height: 1.3;
+  flex: 1;
+  min-width: 0;
+}
+
+.career-entry__title a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.career-entry__title a:hover {
+  color: #c4a8e8;
+}
+
+.career-entry__location {
+  font-family: Inconsolata, monospace;
+  font-size: 12px;
+  color: rgba(196, 168, 232, 0.5);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.career-entry__location i {
+  margin-right: 3px;
+  font-size: 11px;
+}
+
+/* ── Organization ────────────────────────────────────────── */
+.career-entry__org {
+  font-family: Inconsolata, monospace;
+  font-size: 13px;
+  color: #c4a8e8;
+  margin-bottom: 10px;
+  letter-spacing: 0.3px;
+}
+
+/* ── Description ─────────────────────────────────────────── */
+.career-entry__desc {
+  font-family: Raleway, sans-serif;
+  font-size: 13.5px;
+  color: #9a96b8;
+  line-height: 1.7;
+  margin: 0 0 12px 0;
+  border-top: 1px solid rgba(196, 168, 232, 0.08);
+  padding-top: 10px;
+}
+
+/* ── Tags ────────────────────────────────────────────────── */
+.career-entry__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+/* ── Homepage recent card icon ───────────────────────────── */
+.career-recent-card .recent-card-inner {
+  align-items: flex-start;
+}
+
+.career-recent-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: rgba(196, 168, 232, 0.07);
+  border: 1px solid rgba(196, 168, 232, 0.18);
+  flex-shrink: 0;
+  color: #c4a8e8;
+  font-size: 20px;
+  margin-top: 2px;
+  transition: background 0.25s, border-color 0.25s;
+}
+
+.career-recent-card:hover .career-recent-icon {
+  background: rgba(196, 168, 232, 0.14);
+  border-color: rgba(196, 168, 232, 0.38);
+}
+
+/* ── Responsive ──────────────────────────────────────────── */
+@media (max-width: 860px) {
+  .career-page-body {
+    padding: 0 5% 40px 5%;
+  }
+
+  .career-timeline {
+    padding-left: 18px;
+  }
+
+  .career-entry {
+    padding-left: 24px;
+  }
+
+  .career-entry__title {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 560px) {
+  .career-entry__header {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .career-entry__content {
+    padding: 16px 16px;
+  }
+}
