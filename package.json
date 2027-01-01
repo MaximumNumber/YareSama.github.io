@@ -1,0 +1,17 @@
+{
+  "name": "portfolio",
+  "version": "1.0.0",
+  "description": "Yare Sama — personal portfolio and technical blog",
+  "author": "Yare Sama",
+  "scripts": {
+    "build": "node tools/build.js",
+    "start": "node tools/serve.js",
+    "check": "node tools/check.js",
+    "save-images": "node tools/save-images.js",
+    "validate": "node tools/validate.js",
+    "test": "node tools/test-features.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

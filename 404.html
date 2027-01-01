@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <script>
+            if (history.scrollRestoration) history.scrollRestoration = "manual";
+        </script>
+        <meta charset="UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="robots" content="noindex" />
+        <meta
+            name="description"
+            content="Page not found. Head back to the home page."
+        />
+        <meta name="author" content="Yare Sama" />
+        <meta name="theme-color" content="#070614" />
+        <link rel="stylesheet" href="/src/styles/theme.css" />
+        <link rel="stylesheet" href="/src/styles/home.css" />
+        <link rel="stylesheet" href="/src/styles/blog.css" />
+        <link rel="stylesheet" href="/src/styles/shared.css" />
+        <link rel="stylesheet" href="/src/styles/blog-series.css" />
+        <link rel="stylesheet" href="/src/styles/projects.css" />
+        <link rel="stylesheet" href="/src/styles/effects.css" />
+        <link rel="stylesheet" href="/src/styles/career.css" />
+        <link rel="stylesheet" href="/src/styles/features.css" />
+        <link rel="stylesheet" href="/src/styles/responsive.css" />
+        <link
+            rel="icon"
+            type="image/png"
+            href="/src/images/elaina/favicon.png"
+        />
+        <link
+            rel="stylesheet"
+            href="/src/vendor/fontawesome/css/all.min.css"
+            crossorigin="anonymous"
+        />
+        <script type="module" src="/src/scripts/ui/navigation.js"></script>
+        <script type="module" src="/src/scripts/ui/hero.js"></script>
+        <script type="module" src="/src/scripts/ui/effects.js"></script>
+        <title>404 — Page Not Found | Yare Sama</title>
+
+        <link rel="stylesheet" href="/src/styles/not-found.css" />
+    </head>
+
+    <body>
+        <a class="skip-link" href="#main-content">Skip to main content</a>
+        <div id="top-home"></div>
+        <header>
+            <nav id="nav">
+                <div class="navbar">
+                    <a class="nav-brand" href="/">
+                        <img
+                            src="/src/images/elaina/avatar.webp"
+                            alt="Elaina — The Ashen Witch"
+                            class="nav-avatar"
+                        />
+                        <h4 class="nav-title">
+                            Yare<span class="nav-title-gap"></span>Sama
+                        </h4>
+                    </a>
+                    <div class="links">
+                        <a class="nav-link" href="/publications"
+                            >Publications</a
+                        >
+                        <a class="nav-link" href="/projects">Projects</a>
+                        <a class="nav-link" href="/career">Career</a>
+                        <a class="nav-link" href="/blogs">Blog</a>
+                        <a class="nav-link" href="/#contact">Contact</a>
+                    </div>
+                    <div
+                        class="hamburger"
+                        role="button"
+                        tabindex="0"
+                        aria-label="Toggle navigation menu"
+                        aria-expanded="false"
+                    >
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                    </div>
+                </div>
+            </nav>
+        </header>
+        <div id="main-content"></div>
+
+        <main class="nf">
+            <p class="nf-code" role="img" aria-label="404">
+                <span aria-hidden="true">4</span>
+                <img src="/src/images/elaina/error-404.webp" alt="" />
+                <span aria-hidden="true">4</span>
+            </p>
+            <h1>Lost on the journey</h1>
+            <p class="nf-text">Even the Ashen Witch wanders off the path sometimes. This page doesn’t exist or has moved.</p>
+            <div class="nf-actions">
+                <button type="button" class="nf-btn" id="nf-back" hidden>Previous page</button>
+                <a class="nf-btn nf-home" href="/">Back to home</a>
+            </div>
+        </main>
+
+        <footer>
+            <div id="socialLinks" class="icons"></div>
+            <p class="elaina-footer-quote">
+                ✦ "The world is vast, and I've only just set out." — Elaina, The
+                Ashen Witch ✦
+            </p>
+            <div class="github">
+                <a
+                    class="github-link"
+                    href="https://github.com/YareSama/YareSama.github.io"
+                    >Copyright © Yare Sama</a
+                >
+            </div>
+        </footer>
+
+        <script src="/src/scripts/core/helpers.js"></script>
+        <script src="/src/scripts/core/markdown.js"></script>
+        <script src="/src/scripts/ui/pagination.js"></script>
+        <script src="/src/scripts/pages/bibtex-modal.js"></script>
+        <script src="/src/scripts/pages/publication-card.js"></script>
+        <script src="/src/scripts/pages/publications.js"></script>
+        <script src="/src/scripts/pages/projects.js"></script>
+        <script src="/src/scripts/pages/blog-list.js"></script>
+        <script src="/src/scripts/pages/home-articles.js"></script>
+        <script src="/src/scripts/pages/article-renderer.js"></script>
+        <script src="/src/scripts/pages/article-navigation.js"></script>
+        <script src="/src/scripts/pages/article-reading-aids.js"></script>
+        <script src="/src/scripts/pages/blog-post.js"></script>
+        <script src="/src/scripts/pages/career.js"></script>
+        <script src="/src/scripts/pages/home.js"></script>
+        <script src="/src/scripts/core/init.js"></script>
+
+        <script>
+            if (history.length > 1) {
+                var back = document.getElementById("nf-back");
+                back.hidden = false;
+                back.addEventListener("click", function () { history.back(); });
+            }
+        </script>
+    </body>
+</html>

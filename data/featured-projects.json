@@ -1,0 +1,24 @@
+[
+    {
+        "title": "Akiyama Mio",
+        "description": "Mio is an NLP model capable of generating anime song lyrics.",
+        "image": "https://cdn-uploads.huggingface.co/production/uploads/64af7c627ab7586520ed8688/O4sbjXoEsn0mEswzFg1Kp.jpeg",
+        "imageAlt": "Akiyama Mio",
+        "frameworks": "https://skillicons.dev/icons?i=python,pytorch",
+        "frameworksAlt": "Python, PyTorch",
+        "frameworksWidth": "100px",
+        "githubUrl": "https://github.com/YareSama/AkiyamaMio",
+        "externalUrl": "https://github.com/YareSama/AkiyamaMio"
+    },
+    {
+        "title": "Google Play Sentiment Analysis",
+        "description": "Google Play sentiment analysis for reviews apps with BERT. This project uses reviews from 33 applications, the max length being determined by the longest review.",
+        "image": "/src/images/remote/30630afcdb73.png",
+        "imageAlt": "Google Play App Reviews",
+        "frameworks": "https://skillicons.dev/icons?i=python,pytorch",
+        "frameworksAlt": "Python, PyTorch",
+        "frameworksWidth": "100px",
+        "githubUrl": "https://github.com/YareSama/Google-Play-Sentiment-Analysis-With-BERT",
+        "externalUrl": "https://github.com/YareSama/Google-Play-Sentiment-Analysis-With-BERT"
+    }
+]

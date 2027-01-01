@@ -1,0 +1,32 @@
+[
+    {
+        "url": "https://github.com/YareSama",
+        "icon": "./src/images/icons/social/github.svg",
+        "alt": "GitHub",
+        "target": "_blank"
+    },
+    {
+        "url": "mailto:mohammed.khalil.mah@gmail.com",
+        "icon": "./src/images/icons/social/email.svg",
+        "alt": "Email",
+        "target": "_self"
+    },
+    {
+        "url": "https://x.com/YareSama",
+        "icon": "./src/images/icons/social/twitter.svg",
+        "alt": "Twitter / X",
+        "target": "_blank"
+    },
+    {
+        "url": "https://discord.com/users/1115622029178192005",
+        "icon": "./src/images/icons/social/discord.svg",
+        "alt": "Discord",
+        "target": "_blank"
+    },
+    {
+        "url": "https://www.linkedin.com/in/YareSama",
+        "icon": "./src/images/icons/social/linkedin.svg",
+        "alt": "LinkedIn",
+        "target": "_blank"
+    }
+]

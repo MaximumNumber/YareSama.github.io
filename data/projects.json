@@ -1,0 +1,422 @@
+[
+    {
+        "title": "ATHAR",
+        "type": "Dataset",
+        "url": "https://huggingface.co/datasets/mohamed-khalil/ATHAR",
+        "container": "ATHAR: A High-Quality and Diverse Dataset for Collection of Classical Arabic Texts to English Translation",
+        "cover": "https://cdn-uploads.huggingface.co/production/uploads/64af7c627ab7586520ed8688/SwkKk3Z6kT5VZ3Oj-bVMC.jpeg",
+        "tags": [
+            "Datasets",
+            "NLP & LLMs"
+        ]
+    },
+    {
+        "title": "Kaidan Nihonbunka",
+        "type": "Dataset",
+        "url": "https://huggingface.co/datasets/mohamed-khalil/KaidanNihonbunka",
+        "container": "The kaidan Nihonbunka Dataset is a collection of Japanese folklore of ghost stories, also known as kaidan, associated with the traditional Japanese ritual of Hyakumonogatari.",
+        "cover": "https://cdn-uploads.huggingface.co/production/uploads/64af7c627ab7586520ed8688/VbXOBJgHwWFvJHsXTyBUQ.jpeg",
+        "tags": [
+            "Datasets",
+            "Data & Scraping"
+        ]
+    },
+    {
+        "title": "Anime Songs Lyrics",
+        "type": "Dataset",
+        "url": "https://huggingface.co/datasets/mohamed-khalil/AnimeSongsLyrics",
+        "container": "This dataset compiles a diverse collection of lyrics from various anime songs, providing a rich resource for enthusiasts and researchers alike.",
+        "cover": "https://cdn-uploads.huggingface.co/production/uploads/64af7c627ab7586520ed8688/O4sbjXoEsn0mEswzFg1Kp.jpeg",
+        "tags": [
+            "Datasets",
+            "Data & Scraping"
+        ]
+    },
+    {
+        "title": "Anime Quotes",
+        "type": "Dataset",
+        "url": "https://huggingface.co/datasets/mohamed-khalil/AnimeQuotes",
+        "container": "This dataset contains a curated collection of inspiring and memorable quotes from various anime series, sourced from the Anime Motivation website. The quotes are stored as a list of dictionaries and can be easily accessed for analysis, research, or personal enjoyment.",
+        "cover": "https://cdn-uploads.huggingface.co/production/uploads/64af7c627ab7586520ed8688/p5OxsdeQQmJ5ayHMen0X0.jpeg",
+        "tags": [
+            "Datasets",
+            "Data & Scraping"
+        ]
+    },
+    {
+        "title": "BaybBERT",
+        "container": "Learning Project: An implementation of Encoder Transformer (BERT) to develop understanding of Encoder Transformer (BERT) model functioning.",
+        "imageAlt": "Python, PyTorch",
+        "url": "https://github.com/YareSama/BaybBERT",
+        "tags": [
+            "NLP & LLMs",
+            "Deep Learning"
+        ],
+        "type": "Project"
+    },
+    {
+        "title": "BaybGPT",
+        "container": "Learning Project: An implementation of GPT to develop understanding of Decoder-Only Transformer model functioning.",
+        "imageAlt": "Python, PyTorch",
+        "url": "https://github.com/YareSama/BaybGPT",
+        "tags": [
+            "NLP & LLMs",
+            "Deep Learning"
+        ],
+        "type": "Project"
+    },
+    {
+        "title": "Transformer Implementation",
+        "container": "Learning Project: An implementation of Transformer to develop understanding of encoder-decoder Transformer architecture functioning.",
+        "imageAlt": "Python, PyTorch",
+        "url": "https://github.com/YareSama/Transformer-Implementation",
+        "tags": [
+            "NLP & LLMs",
+            "Deep Learning"
+        ],
+        "type": "Project"
+    },
+    {
+        "title": "Google Translate OCR Extract Text From PDF",
+        "container": "Extract text from PDFs using Google Translate",
+        "imageAlt": "Python",
+        "url": "https://github.com/YareSama/GoogleTranslateOCRExtractTextFromPDF",
+        "tags": [
+            "Data & Scraping",
+            "Tools"
+        ],
+        "type": "Project"
+    },
+    {
+        "title": "DeepSeek Chat",
+        "container": "Chat application / deep search assistant (Python project).",
+        "imageAlt": "Python",
+        "url": "https://github.com/YareSama/DeepSeek-Chat",
+        "tags": [
+            "NLP & LLMs",
+            "Tools"
+        ],
+        "type": "Project"
+    },
+    {
+        "title": "Loss Effect Analysis",
+        "container": "LossEffectAnalysis is a project that explores the impact of different loss functions on optimization dynamics and model performance in binary classification tasks",
+        "imageAlt": "Python/Jupyter, PyTorch",
+        "url": "https://github.com/YareSama/LossEffectAnalysis",
+        "tags": [
+            "Deep Learning"
+        ],
+        "type": "Project"
+    },
+    {
+        "title": "HyperOpt-Tuner",
+        "container": "Hyperparameter Tuning.",
+        "imageAlt": "Python/Jupyter, PyTorch",
+        "url": "https://github.com/YareSama/HyperOpt-Tuner",
+        "tags": [
+            "Deep Learning"
+        ],
+        "type": "Project"
+    },
+    {
+        "title": "Catchy",
+        "container": "Comparing and Optimizing Gradient Descent Variants in Deep Learning",
+        "imageAlt": "Python/Jupyter, PyTorch",
+        "url": "https://github.com/YareSama/catchy",
+        "tags": [
+            "Deep Learning"
+        ],
+        "type": "Project"
+    },
+    {
+        "title": "YareSama.github.io",
+        "container": "A fast lightweight personal portfolio and technical blog built entirely without frameworks or bundlers.",
+        "imageAlt": "HTML, CSS, JS",
+        "url": "https://github.com/YareSama/YareSama.github.io",
+        "tags": [
+            "Web Apps"
+        ],
+        "type": "Project"
+    },
+    {
+        "title": "Kaidan Nihonbunka",
+        "container": "Kaidan Nihonbunka: A Journey Through Hyakumonogatari's Ghostly Tales (Scraping / Dataset).",
+        "imageAlt": "Python/Scraper",
+        "url": "https://github.com/YareSama/KaidanNihonbunka",
+        "tags": [
+            "Data & Scraping"
+        ],
+        "type": "Project"
+    },
+    {
+        "title": "Akiyama Mio",
+        "container": "Mio is NLP model capable of generating anime lyrics",
+        "imageAlt": "Python/NLP",
+        "url": "https://github.com/YareSama/AkiyamaMio",
+        "tags": [
+            "NLP & LLMs"
+        ],
+        "type": "Project"
+    },
+    {
+        "title": "Anime Songs Lyrics",
+        "container": "Anime Songs Lyrics (Scraping / Dataset).",
+        "imageAlt": "Python/Scraper",
+        "url": "https://github.com/YareSama/AnimeSongsLyrics",
+        "tags": [
+            "Data & Scraping"
+        ],
+        "type": "Project"
+    },
+    {
+        "title": "Anime Quotes",
+        "container": "Anime quotes (Scraping / Dataset).",
+        "imageAlt": "Python/NLP",
+        "url": "https://github.com/YareSama/AnimeQuotes",
+        "tags": [
+            "Data & Scraping"
+        ],
+        "type": "Project"
+    },
+    {
+        "title": "Try Git & Github",
+        "container": "This Repo contains all the common commands in Git, You can fork this Repo and add the commands you want to add or practice on Github workflow and Git commands",
+        "imageAlt": "Git, Github, Python",
+        "url": "https://github.com/YareSama/Try-Git-and-Github",
+        "tags": [
+            "Learning"
+        ],
+        "type": "Project"
+    },
+    {
+        "title": "Know Medical Dialogues With LLama2",
+        "container": "I created this project for learning how to finetune an LLM for understanding and generating medically-informed dialogue.",
+        "imageAlt": "Python, PyTorch, Transformers",
+        "url": "https://github.com/YareSama/know-Medical-Dialogues-With-LLama2",
+        "tags": [
+            "NLP & LLMs"
+        ],
+        "type": "Project"
+    },
+    {
+        "title": "Myanimelist Scraper",
+        "container": "Myanimelist Scraper that scrapes anime data, reviews and characters information from Myanimelist.net.",
+        "imageAlt": "Python",
+        "url": "https://github.com/YareSama/myanimelist-scraper",
+        "tags": [
+            "Data & Scraping"
+        ],
+        "type": "Project"
+    },
+    {
+        "title": "Identify the Entity of Traditional Chinese Medicine With BERT",
+        "container": "Identify the entity of traditional Chinese medicine with BERT Chinese",
+        "imageAlt": "Python/NLP",
+        "url": "https://github.com/YareSama/Identify-the-entity-of-traditional-Chinese-medicine-with-BERT",
+        "tags": [
+            "NLP & LLMs"
+        ],
+        "type": "Project"
+    },
+    {
+        "title": "Entity Extraction With BERT",
+        "container": "Entity extraction with BERT",
+        "imageAlt": "Python/NLP",
+        "url": "https://github.com/YareSama/entity-extraction-with-BERT",
+        "tags": [
+            "NLP & LLMs"
+        ],
+        "type": "Project"
+    },
+    {
+        "title": "Fungi Diagnostic Chars Comparison Japanese Classification With BERT",
+        "container": "fungi diagnostic chars comparison japanese with BERT base japanese",
+        "imageAlt": "Python, PyTorch",
+        "url": "https://github.com/YareSama/fungi-diagnostic-chars-comparison-japanese-classification-with-BERT",
+        "tags": [
+            "NLP & LLMs"
+        ],
+        "type": "Project"
+    },
+    {
+        "title": "Songs Genre Classification by Lyrics With BERT and LoRA",
+        "container": "Songs Genre Classification by Lyrics With BERT And LoRA",
+        "imageAlt": "Python, PyTorch",
+        "url": "https://github.com/YareSama/Songs-Genre-Classification-by-Lyrics-With-BERT-And-LoRA",
+        "tags": [
+            "NLP & LLMs"
+        ],
+        "type": "Project"
+    },
+    {
+        "title": "Google Play Sentiment Analysis With BERT",
+        "container": "Google Play Sentiment Analysis With BERT",
+        "imageAlt": "Python/NLP",
+        "url": "https://github.com/YareSama/Google-Play-Sentiment-Analysis-With-BERT",
+        "tags": [
+            "NLP & LLMs"
+        ],
+        "type": "Project"
+    },
+    {
+        "title": "Member API",
+        "container": "A simple API built with Flask.",
+        "imageAlt": "Python, Flask",
+        "url": "https://github.com/YareSama/Member-API",
+        "tags": [
+            "Web Apps"
+        ],
+        "type": "Project"
+    },
+    {
+        "title": "Food Tracker",
+        "container": "Food Tracker App used with Python Flask HTML, CSS, SQL Alchemy and SQLite",
+        "imageAlt": "Python, Flask, HTML, CSS, SQLite",
+        "url": "https://github.com/YareSama/Food-Tracker",
+        "tags": [
+            "Web Apps"
+        ],
+        "type": "Project"
+    },
+    {
+        "title": "Ninja Files",
+        "container": "Static/HTML project (website files).",
+        "imageAlt": "HTML",
+        "url": "https://github.com/YareSama/ninja-files",
+        "tags": [
+            "Web Apps"
+        ],
+        "type": "Project"
+    },
+    {
+        "title": "Questions and Answers",
+        "container": "Questions & Answers App (Python Flask HTML, CSS, SQL Alchemy and SQLite).",
+        "imageAlt": "Python, Flask, HTML, CSS, SQLite",
+        "url": "https://github.com/YareSama/questions-and-answers",
+        "tags": [
+            "Web Apps"
+        ],
+        "type": "Project"
+    },
+    {
+        "title": "Todo List",
+        "container": "Todo list (Flask/Html project).",
+        "imageAlt": "Python, HTML",
+        "url": "https://github.com/YareSama/Todo-List",
+        "tags": [
+            "Web Apps"
+        ],
+        "type": "Project"
+    },
+    {
+        "title": "Translate Subtitles Files",
+        "container": "Translate subtitles files (Python utility).",
+        "imageAlt": "Python",
+        "url": "https://github.com/YareSama/translate-subtitles-files",
+        "tags": [
+            "Tools"
+        ],
+        "type": "Project"
+    },
+    {
+        "title": "Numpy",
+        "container": "Everything I learn in numpy",
+        "imageAlt": "Python, NumPy",
+        "url": "https://github.com/YareSama/Numpy",
+        "tags": [
+            "Learning"
+        ],
+        "type": "Project"
+    },
+    {
+        "title": "Machine Learning From Scratch",
+        "container": "Machine Learning From Scratch, just use Python and NumPy",
+        "imageAlt": "Python/NumPy",
+        "url": "https://github.com/YareSama/Machine-Learning-From-Scratch",
+        "tags": [
+            "Deep Learning",
+            "Learning"
+        ],
+        "type": "Project"
+    },
+    {
+        "title": "Write Text in GIF",
+        "container": "Write Text in GIF is a script using Python",
+        "imageAlt": "Python",
+        "url": "https://github.com/YareSama/Write-Text-in-GIF",
+        "tags": [
+            "Tools"
+        ],
+        "type": "Project"
+    },
+    {
+        "title": "Discussion Board",
+        "container": "My First Django Project Discussion Board",
+        "imageAlt": "Python, Django, HTML, CSS",
+        "url": "https://github.com/YareSama/Discussion-Board",
+        "tags": [
+            "Web Apps"
+        ],
+        "type": "Project"
+    },
+    {
+        "title": "Weather App",
+        "container": "My second project in Django Weather App",
+        "imageAlt": "Python, Django, HTML, CSS",
+        "url": "https://github.com/YareSama/Weather-App",
+        "tags": [
+            "Web Apps"
+        ],
+        "type": "Project"
+    },
+    {
+        "title": "Learning SQL",
+        "container": "Here I write everything I learn in SQL using MySQL",
+        "imageAlt": "MySQL",
+        "url": "https://github.com/YareSama/Learning-SQL",
+        "tags": [
+            "Learning"
+        ],
+        "type": "Project"
+    },
+    {
+        "title": "Download Project",
+        "container": "Download Files And Download Videos And Audio From YouTube And Playlist From YouTube",
+        "imageAlt": "Python, PyQt",
+        "url": "https://github.com/YareSama/Download-Progect",
+        "tags": [
+            "Tools"
+        ],
+        "type": "Project"
+    },
+    {
+        "title": "Tetris Game",
+        "container": "Create Tetris Game Using Python Language and Pygame Library",
+        "imageAlt": "Python, Pygame",
+        "url": "https://github.com/YareSama/Tetris-Game",
+        "tags": [
+            "Games"
+        ],
+        "type": "Project"
+    },
+    {
+        "title": "Python Project Tic Tac Toe",
+        "container": "Tic Tac Toe Python Project (X, O) Project Using Python Language and Pygame Library",
+        "imageAlt": "Python, Pygame",
+        "url": "https://github.com/YareSama/Python-Project-Tic-Tac-Toe",
+        "tags": [
+            "Games"
+        ],
+        "type": "Project"
+    },
+    {
+        "title": "Python Project Typing Speed-Game",
+        "container": "A project to test writing speed, accuracy and time using the Python language and the Pygame library",
+        "imageAlt": "Python, Pygame",
+        "url": "https://github.com/YareSama/Python-Project-Typing-Speed-Game",
+        "tags": [
+            "Games"
+        ],
+        "type": "Project"
+    }
+]
